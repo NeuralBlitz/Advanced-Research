@@ -1,6 +1,6 @@
 torch>=2.0.0
 numpy>=1.21.0
-scipy>=1.7.0
+scipy>=1.15.3
 matplotlib>=3.5.0
 jupyter>=1.1.1
 pydantic>=2.13.3
@@ -24,15 +24,15 @@ gitpython>=3.1.0
 tree-sitter>=0.20.0
 neuralblitz-v50>=1.0.0
 jax>=0.4.0
-flax>=0.7.0
+flax>=0.10.7
 equinox>=0.10.0
 
 # Development dependencies
 pytest>=7.0.0
-pytest-asyncio>=1.2.0
+pytest-asyncio>=1.4.1.post1
 black>=23.0.0
-pytest-asyncio>=0.21.0
+pytest-asyncio>=1.4.1.post1
 black>=25.11.0
 ruff>=0.1.0
 mypy>=1.0.0
-pre-commit>=4.3.0
+pre-commit>=4.6.2

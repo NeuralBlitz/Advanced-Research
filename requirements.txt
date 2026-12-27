@@ -23,7 +23,7 @@ opencode-api>=1.0.0
 gitpython>=3.1.0
 tree-sitter>=0.20.0
 neuralblitz-v50>=1.0.0
-jax>=0.4.0
+jax>=0.6.2
 flax>=0.10.7
 equinox>=0.10.0
 
